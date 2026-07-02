@@ -1,0 +1,1 @@
+docker run --name nginx --rm -p 8080:80 jonathanmborges/nginx:latest
